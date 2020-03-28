@@ -1,3 +1,5 @@
+### [[Previous Step|Step 1]]
+
 # Configure Project
 
 ### Update ```src/strings.ts```
