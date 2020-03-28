@@ -22,7 +22,7 @@ The first step is to create a classic wiki or webpart page. Go to the "Pages" li
 
 #### 3) Edit the content editor webpart
 
-#### 4) Set the "Content Link" property to https://[tenant].sharepoint.com/clientsideassets/solution/index.html
+#### 4) Set the "Content Link" property to the relative url of the index.html file
 
 ### JavaScript
 
