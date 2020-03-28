@@ -2,7 +2,7 @@
 
 # Configure Project
 
-### Update ```src/strings.ts```
+### Update Global Variables (src/strings.ts)
 
 The global constants will need to be updated, based on project specifications.
 
