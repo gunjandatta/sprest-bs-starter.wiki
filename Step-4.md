@@ -41,3 +41,7 @@ The first step is to create a classic wiki or webpart page. Go to the "Pages" li
 ### Solution
 
 ![Solution](https://github.com/gunjandatta/sprest-bs-starter/blob/master/assets/images/solution.png)
+
+## Start Coding
+
+That's it. You're now setup to start coding you SharePoint solution.
