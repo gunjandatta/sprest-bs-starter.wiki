@@ -44,4 +44,4 @@ The first step is to create a classic wiki or webpart page. Go to the "Pages" li
 
 ## Start Coding
 
-That's it. You're now setup to start coding you SharePoint solution.
+That's it. You're now setup to start coding your SharePoint solution.
