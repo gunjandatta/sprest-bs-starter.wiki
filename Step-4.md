@@ -34,7 +34,9 @@ The first step is to create a classic wiki or webpart page. Go to the "Pages" li
 
 #### 3) Add Solution to Page
 
-```Project.Configuration.addToPage("/clientsideassets/solution/test.aspx");```
+The global variable name was defined in the ```src/strings.ts``` file.
+
+```MyProject.Configuration.addToPage("/clientsideassets/solution/test.aspx");```
 
 ![Add Solution](https://github.com/gunjandatta/sprest-bs-starter/blob/master/assets/images/add-solution.png)
 
