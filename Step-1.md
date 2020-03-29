@@ -12,6 +12,12 @@ We don't need a reference to the starter project, so we will remove the .git hid
 
 ```rm -rf my-project/.git```
 
+### Remove Project Images
+
+Clear and/or remove the images folder.
+
+```rm -rf my-project/assets/images```
+
 ### Update Project Name
 
 Update the ```./package.json``` "name" property to the project name. This name will be referenced as the output file for the solution.
