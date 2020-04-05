@@ -10,6 +10,7 @@ This demo will give a step-by-step tutorial of using this starter project.
 ## Overview
 
 - [[Clone Project|Step 1]]
-- [[Configure Project|Step 2]]
-- [[Build Solution|Step 3]]
-- [[Demo|Step 4]]
+- [[Solution Overview|Step 2]]
+- [[Configure Project|Step 3]]
+- [[Build Solution|Step 4]]
+- [[Demo|Step 5]]
