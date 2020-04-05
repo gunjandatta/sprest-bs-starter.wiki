@@ -8,8 +8,11 @@
 
 ```js
 {
-  "name": "project", // Referenced by webpack.config.js as the output filename.
-  "main": "src/index.ts" // Referenced by webpack.config.js as the entry point of the solution.
+  // Referenced by webpack.config.js as the output filename.
+  "name": "project",
+
+  // Referenced by webpack.config.js as the entry point of the solution.
+  "main": "src/index.ts"
 }
 ```
 
