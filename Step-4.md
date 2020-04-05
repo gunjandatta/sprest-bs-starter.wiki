@@ -4,7 +4,7 @@
 
 ## Upload Solution Assets
 
-![Upload Assets](https://github.com/gunjandatta/sprest-bs-starter/blob/master/assets/images/upload-assets.png)
+![Upload Assets](images/upload-assets.png)
 
 * index.html - Uploaded from the solution ```assets``` folder
 * project.js - Uploaded from the solution ```dist``` folder
@@ -38,11 +38,11 @@ The global variable name was defined in the ```src/strings.ts``` file.
 
 ```MyProject.Configuration.addToPage("/clientsideassets/solution/test.aspx");```
 
-![Add Solution](https://github.com/gunjandatta/sprest-bs-starter/blob/master/assets/images/add-solution.png)
+![Add Solution](add-solution.png)
 
 ### Solution
 
-![Solution](https://github.com/gunjandatta/sprest-bs-starter/blob/master/assets/images/solution.png)
+![Solution](solution.png)
 
 ## Start Coding
 
