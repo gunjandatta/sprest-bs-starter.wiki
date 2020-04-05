@@ -9,11 +9,20 @@
  * Global Constants
  */
 export default {
-    AppElementId: "project-app", // The element id in assets/index.html
-    GlobalVariable: "MyProject", // Referenced by src/index.ts to set the global variable
-    ProjectName: "Project", // Referenced as needed
-    ProjectDescription: "Created using the gd-sprest-bs library.", // Referenced as needed
-    SolutionUrl: "/sites/dev/siteassets/sprest-bs-starter/index.html" // Referenced by the src/cfg.ts to set the content editor webpart link url
+    // The element id in assets/index.html
+    AppElementId: "project-app",
+
+    // Referenced by src/index.ts to set the global variable
+    GlobalVariable: "MyProject",
+
+    // Referenced as needed
+    ProjectName: "Project",
+
+    // Referenced as needed
+    ProjectDescription: "Created using the gd-sprest-bs library.",
+
+    // Referenced by the src/cfg.ts to set the content editor webpart link url
+    SolutionUrl: "/sites/dev/siteassets/sprest-bs-starter/index.html"
 }
 ```
 
