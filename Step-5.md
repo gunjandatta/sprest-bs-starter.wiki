@@ -38,11 +38,11 @@ The global variable name was defined in the ```src/strings.ts``` file.
 
 ```MyProject.Configuration.addToPage("/clientsideassets/solution/test.aspx");```
 
-![Add Solution](add-solution.png)
+![Add Solution](images/add-solution.png)
 
 ### Solution
 
-![Solution](solution.png)
+![Solution](images/solution.png)
 
 ## Start Coding
 
