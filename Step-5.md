@@ -30,13 +30,13 @@ The first step is to create a classic wiki or webpart page. Go to the "Pages" li
 
 #### 2) Reference the solution
 
-```var s=document.createElement("script"); s.src="/clientsideassets/solution/project.js"; document.head.appendChild(s);```
+```var s=document.createElement("script"); s.src="/sites/dev/siteassets/sp-examples/project.js"; document.head.appendChild(s);```
 
 #### 3) Add Solution to Page
 
 The global variable name was defined in the ```src/strings.ts``` file.
 
-```MyProject.Configuration.addToPage("/clientsideassets/solution/test.aspx");```
+```MyProject.Configuration.addToPage("/sites/dev/siteassets/sp-examples/test.aspx");```
 
 ![Add Solution](images/add-solution.png)
 
