@@ -4,7 +4,7 @@
 
 The first step is to clone the project into a new folder.
 
-```git clone https://github.com/gunjandatta/sprest-bs-starter my-project```
+```git clone https://github.com/gunjandatta/sprest-bs-starter sp-dashboard```
 
 ### Remove Repository Reference
 
