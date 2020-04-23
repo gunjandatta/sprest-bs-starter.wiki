@@ -1,37 +1,23 @@
 ### [[Previous Step|Step 2]]
 
-# Configure Project
+# Solution Configuration
 
-### Update Global Variables (src/strings.ts)
+### Package Configuration (package.json)
 
-```ts
-/**
- * Global Constants
- */
-export default {
-    // The element id in assets/index.html
-    AppElementId: "project-app",
+#### 1) Update the Project Name
 
-    // Referenced by src/index.ts to set the global variable
-    GlobalVariable: "MyProject",
+```js
+{
+  // Referenced by webpack.config.js as the output filename.
+  "name": "project",
 
-    // Referenced as needed
-    ProjectName: "Project",
-
-    // Referenced as needed
-    ProjectDescription: "Created using the gd-sprest-bs library.",
-
-    // Referenced by the src/cfg.ts to set the content editor webpart link url
-    SolutionUrl: "/sites/dev/siteassets/sprest-bs-starter/index.html"
+  // Referenced by webpack.config.js as the entry point of the solution.
+  "main": "src/index.ts"
 }
 ```
 
-#### AppElementId
+#### 2) Add Libraries
 
-This property must match the element id defined in the ```assets/index.html``` file.
-
-#### SolutionUrl
-
-This property must match the location the ```assets/index.html, dist/[project name].js``` files are stored in SharePoint. This is the ```ContentLink``` property of the content editor webpart installed by this solution.
+Install the required libraries using your preferred method. You can reference [npm](https://www.npmjs.com/) to search for the available libraries.
 
 ### [[Next Step|Step 4]]

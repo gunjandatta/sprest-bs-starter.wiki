@@ -1,23 +1,27 @@
 ### [[Previous Step|Step 1]]
 
-# Solution Overview
+# Clone Project
 
-### Package Configuration (package.json)
+### Clone the Solution
 
-#### 1) Update the Project Name
+The first step is to clone the project into a new folder.
 
-```js
-{
-  // Referenced by webpack.config.js as the output filename.
-  "name": "project",
+```git clone https://github.com/gunjandatta/sprest-bs-starter my-project```
 
-  // Referenced by webpack.config.js as the entry point of the solution.
-  "main": "src/index.ts"
-}
-```
+### Remove Repository Reference
 
-#### 2) Add Libraries
+We don't need a reference to the starter project, so we will remove the .git hidden directory.
 
-Install the required libraries using your preferred method. You can reference [npm](https://www.npmjs.com/) to search for the available libraries.
+```rm -rf my-project/.git```
+
+### Remove Project Images
+
+Clear and/or remove the images folder.
+
+```rm -rf my-project/assets/images```
+
+### Update Project Name
+
+Update the ```./package.json``` "name" property to the project name. This name will be referenced as the output file for the solution.
 
 ### [[Next Step|Step 3]]
