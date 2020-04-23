@@ -6,19 +6,13 @@
 
 The first step is to clone the project into a new folder.
 
-```git clone https://github.com/gunjandatta/sprest-bs-starter sp-dashboard```
+```git clone https://github.com/gunjandatta/sprest-bs-starter my-project```
 
 ### Remove Repository Reference
 
 We don't need a reference to the starter project, so we will remove the .git hidden directory.
 
-```rm -r sp-dashboard/.git```
-
-### Remove Project Images
-
-Clear and/or remove the images folder.
-
-```rm -rf my-project/assets/images```
+```rm -r my-project/.git```
 
 ### Update Project Name
 
