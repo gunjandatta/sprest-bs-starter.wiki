@@ -32,6 +32,6 @@ This property must match the element id defined in the ```assets/index.html``` f
 
 #### SolutionUrl
 
-This property must match the location the ```assets/index.html, dist/[project name].js``` files are stored in SharePoint. This is the ```ContentLink``` property of the content editor webpart installed by this solution.
+This property must match the location the ```assets/index.html, dist/project.js``` files are stored in SharePoint. This is the ```ContentLink``` property of the content editor webpart installed by this solution.
 
 ### [[Next Step|Step 5]]
